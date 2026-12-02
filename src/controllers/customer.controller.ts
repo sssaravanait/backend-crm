@@ -12,9 +12,8 @@ import {
 
 // Controllers only translate HTTP <-> service calls. No business rules here.
 export class CustomerController {
-    constructor(private readonly service: CustomerService) {
-
-    }
+    
+    constructor(private readonly service: CustomerService) {}
 
     getAll = async (req: Request, res: Response): Promise<void> => {
         const query = getValidated<ListCustomersQuery>(res, "query");
